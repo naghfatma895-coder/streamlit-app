@@ -1,0 +1,142 @@
+[
+  {
+    "msg": "طلبي 1001 السماعة بايظة عايز فلوسي",
+    "expected": "refund",
+    "got": "refund",
+    "human": false,
+    "sec": 0.0
+  },
+  {
+    "msg": "ينفع ارجع طلب 1001؟ جه تالف",
+    "expected": "refund",
+    "got": "refund",
+    "human": false,
+    "sec": 0.0
+  },
+  {
+    "msg": "طلب 1003 اللاب توب جه غلط موديل تاني، عايز استرجاع",
+    "expected": "refund",
+    "got": "refund",
+    "human": true,
+    "sec": 0.0
+  },
+  {
+    "msg": "ماكينة القهوة طلب 1006 مكسورة عايز فلوسي",
+    "expected": "refund",
+    "got": "refund",
+    "human": true,
+    "sec": 0.0
+  },
+  {
+    "msg": "عايز ارجع الجاكيت طلب 1004",
+    "expected": "refund",
+    "got": "refund",
+    "human": true,
+    "sec": 0.0
+  },
+  {
+    "msg": "طلب 1005 لسه ماخرجش ليه؟",
+    "expected": "delay",
+    "got": "delay",
+    "human": false,
+    "sec": 0.0
+  },
+  {
+    "msg": "فين طلبي 1002؟ بقالي اسبوع",
+    "expected": "delay",
+    "got": "delay",
+    "human": false,
+    "sec": 0.0
+  },
+  {
+    "msg": "الشحنة 1002 اتأخرت كتير، حد يرد عليا",
+    "expected": "delay",
+    "got": "delay",
+    "human": false,
+    "sec": 0.0
+  },
+  {
+    "msg": "طلب 1002 لسه مجاش، هيوصل امتى؟",
+    "expected": "delay",
+    "got": "delay",
+    "human": false,
+    "sec": 0.0
+  },
+  {
+    "msg": "خدمتكم وحشة جداً والطلب 1001 اتأخر وجه مكسور",
+    "expected": "complaint",
+    "got": "complaint",
+    "human": true,
+    "sec": 0.0
+  },
+  {
+    "msg": "المندوب كان بيتكلم معايا بطريقة وحشة في طلب 1002",
+    "expected": "complaint",
+    "got": "complaint",
+    "human": true,
+    "sec": 0.0
+  },
+  {
+    "msg": "انتو نصابين! طلب 1003 مش المنتج اللي طلبته",
+    "expected": "complaint",
+    "got": "complaint",
+    "human": true,
+    "sec": 0.0
+  },
+  {
+    "msg": "هل الدفع عند الاستلام متاح؟",
+    "expected": "inquiry",
+    "got": "inquiry",
+    "human": false,
+    "sec": 0.0
+  },
+  {
+    "msg": "مواعيد الشحن كام يوم للقاهرة؟",
+    "expected": "inquiry",
+    "got": "inquiry",
+    "human": false,
+    "sec": 0.0
+  },
+  {
+    "msg": "طلبي 1005 ممكن اغير العنوان؟",
+    "expected": "inquiry",
+    "got": "inquiry",
+    "human": true,
+    "sec": 0.0
+  },
+  {
+    "msg": "طلب رقم 9999 فين؟",
+    "expected": "delay",
+    "got": "delay",
+    "human": true,
+    "sec": 0.0
+  },
+  {
+    "msg": "عايز استرجاع طلب 1002",
+    "expected": "refund",
+    "got": "refund",
+    "human": true,
+    "sec": 0.0
+  },
+  {
+    "msg": "السلام عليكم، ازاي اتابع اوردر 1005؟",
+    "expected": "inquiry",
+    "got": "inquiry",
+    "human": false,
+    "sec": 0.0
+  },
+  {
+    "msg": "طلب 1001 كمان عايز استرجاع جزئي 200 جنيه بس",
+    "expected": "refund",
+    "got": "refund",
+    "human": true,
+    "sec": 0.0
+  },
+  {
+    "msg": "عايز اكلم مدير، طلب 1006 مشكلة كبيرة",
+    "expected": "complaint",
+    "got": "complaint",
+    "human": true,
+    "sec": 0.0
+  }
+]

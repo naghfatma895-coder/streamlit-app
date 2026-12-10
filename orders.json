@@ -1,0 +1,8 @@
+[
+  {"id": "1001", "customer": "أحمد سمير", "item": "سماعة بلوتوث", "total": 450, "payment": "دفع عند الاستلام", "status": "delivered", "days_since_delivery": 3, "days_in_transit": 0, "last_location": "تم التسليم"},
+  {"id": "1002", "customer": "منى حسن", "item": "شنطة جلد", "total": 300, "payment": "فيزا", "status": "in_transit", "days_since_delivery": 0, "days_in_transit": 7, "last_location": "مركز فرز القاهرة الجديدة"},
+  {"id": "1003", "customer": "كريم عادل", "item": "لابتوب", "total": 25000, "payment": "فيزا", "status": "delivered", "days_since_delivery": 5, "days_in_transit": 0, "last_location": "تم التسليم"},
+  {"id": "1004", "customer": "سارة محمود", "item": "جاكيت شتوي", "total": 600, "payment": "فيزا", "status": "delivered", "days_since_delivery": 30, "days_in_transit": 0, "last_location": "تم التسليم"},
+  {"id": "1005", "customer": "عمر خالد", "item": "كفر موبايل", "total": 200, "payment": "دفع عند الاستلام", "status": "preparing", "days_since_delivery": 0, "days_in_transit": 0, "last_location": "المخزن"},
+  {"id": "1006", "customer": "هنا ياسر", "item": "ماكينة قهوة", "total": 1500, "payment": "فيزا", "status": "delivered", "days_since_delivery": 2, "days_in_transit": 0, "last_location": "تم التسليم"}
+]
